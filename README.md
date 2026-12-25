@@ -11,11 +11,11 @@ Practical 1 to 6
 
 Unit 2
 
-Practical 7 to 13
+Practical 7 to 12
 
 Unit 3
 
-Practical 14 to 18
+Practical 13 to 18
 
 Unit 4
 
